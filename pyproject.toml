@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hkaudio"
+version = "0.1.0"
+description = "Haitsma-Kalker style audio fingerprint: tell re-encodes of the same audio from different mixes"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+hkaudio = "hkaudio.cli:main"
+
+[tool.setuptools]
+packages = ["hkaudio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
